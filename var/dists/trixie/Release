@@ -1,24 +1,24 @@
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Mon, 16 Nov 2026 13:52:02 +0000
+Date: Tue, 01 Dec 2026 10:30:24 +0000
 Description: Variscite var packages for trixie
 Label: Variscite
 Origin: Variscite
 Suite: trixie
 MD5Sum:
- 70e9928d5f2a69358e8bede13879e837              189 Release
- 5b790c587916bd03c95b16c76c82d8be            12832 main/binary-arm64/Packages
- e693b585640eaf46d9c38d040ddac2af             3746 main/binary-arm64/Packages.gz
+ 5e058519b2bfeff115c1a5be89fc9e3c              189 Release
+ ca4080351de03cc4b112836215a18f05            28374 main/binary-arm64/Packages
+ 27fceb7c5f5d6e27b841652f5668ac58             6401 main/binary-arm64/Packages.gz
 SHA1:
- dedda167905c096649f5d3f0ba2291cab2f2fd0e              189 Release
- 6496dea9a7243be764eedadb1cfcbf3af945b66f            12832 main/binary-arm64/Packages
- c37d9eaae0d314128c793cfd835cac5a4cbfa7e6             3746 main/binary-arm64/Packages.gz
+ c6df5bcb2d392a285ed74dbd7c3f493f24b2e55f              189 Release
+ 9d9d5582d030b5314607924775332b74d24161a6            28374 main/binary-arm64/Packages
+ f91376fbfbe58785d4596f619925be1d353a5cde             6401 main/binary-arm64/Packages.gz
 SHA256:
- 173444089e0a5eb40fd9cf1e62a61423e0d31d33a424f17dab649cb5b650a403              189 Release
- 1a2e08010c9156e6f64668460d29488f2d26429f713f8bcf8d4de64980e0f317            12832 main/binary-arm64/Packages
- 24b7bff3fb0982ca4938571c1ddae5d2994d60c6df5fc1b518220b34fd3c834a             3746 main/binary-arm64/Packages.gz
+ fedaf95134612142464d471db84fbe2268126272cf800effce218d4bd076268a              189 Release
+ e9857e787254be3e8755d2a0fef47abe266870a54a92eefd7e1e8b1111a8eec0            28374 main/binary-arm64/Packages
+ 6f094d0d74b83f6e653c56a6aa91c7c3b7a662e056c980d5292a173154bdd171             6401 main/binary-arm64/Packages.gz
 SHA512:
- df9fb57e9f7a308b6329a6465d9abc556236869aae8d81b0c4820572629d18640b0e13151d8adc31823b0ea5e9782c46fc8b97cf2ee350c82582f1304cd49350              189 Release
- 1bef44d9a9a4b33adc65171c497f1bbcdb505b45868fcb02c8db0a4212f81a2e73d638c85f2f47af7ad5121550e38af8ba6ba15eeb1c5d411d4c6e6d89778267            12832 main/binary-arm64/Packages
- 131c278c93db9407154a26adf2f0300582122502bfe171f2d904ac8270cd1e33f1ce7460a86a40fb09083011f3159d8f9945decb9236881356bbff712710c07e             3746 main/binary-arm64/Packages.gz
+ f3dcc6ec85c147e2405eb6507fc529d990073b9ec35cbc21862c5e31d04ba339cb124c9faba821fcadd82b6d72e7d99468a20c41eb112877b21ed2812c149386              189 Release
+ 136e5e1772e502e1c6f9059645e7abfb6f73f63b00ba8094e7464057ae97342ec92d2dcec9503baba9af3e5e4be905cfad7304f2259a36b7303fd6f2a963c25c            28374 main/binary-arm64/Packages
+ 7ccfa49baeb64d50ef8787c0fb3923dba134066cbd69aa4aaebf2b51ecc6300d96d39f18b2c3795788a0ee50405c89d977bc1c13bdd8d722e1878244fced9138             6401 main/binary-arm64/Packages.gz
