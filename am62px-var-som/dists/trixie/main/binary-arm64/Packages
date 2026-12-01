@@ -1,0 +1,23 @@
+Package: iw612-utils
+Version: 1.0+1a2a0154295e11c7b20628e7ae63c0377d659c30-r0
+Architecture: all
+Maintainer: Matthias Proske <matthias.p@variscite.com>
+Installed-Size: 31
+Depends: gpiod (>= 2.0), iproute2, kmod, bluez, util-linux, var-gpio-utils, var-wireless-utils-wifi, var-wireless-utils-bt, firmware-nxp-wifi
+Filename: pool/trixie/i/iw612-utils_1.0+1a2a0154295e11c7b20628e7ae63c0377d659c30-r0_all.deb
+Size: 4056
+MD5sum: 42a43123673bdd2a585b0f9b6d73859a
+SHA1: 45b11d2d986ffae77f29a85b1620daa9e1c351c6
+SHA256: 426b2e2491abc93aca0b930a42499bdf9dfd82b2d120fde4d36b4b59394510a4
+Section: embedded
+Priority: optional
+Homepage: https://github.com/varigit/meta-variscite-bsp-ti
+Description: IW612 wireless setup scripts for VAR-SOM-AM62P
+ Hardware-specific startup, shutdown and reset hooks for the Variscite
+ VAR-SOM-AM62P with NXP IW612 wireless hardware. These hooks are executed
+ by the services provided by var-wireless-utils. Also provides NetworkManager
+ configuration and the NXP firmware parameter file link. The OpenThread
+ hook is currently disabled.
+ .
+ This package is not intended for VAR-SOM-AM62 or NXP i.MX boards.
+
