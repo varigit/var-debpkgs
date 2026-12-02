@@ -1,14 +1,14 @@
 Package: iw612-utils
-Version: 1.0+1a2a0154295e11c7b20628e7ae63c0377d659c30-r0
+Version: 1.0+1a2a0154295e11c7b20628e7ae63c0377d659c30-r1
 Architecture: all
 Maintainer: Matthias Proske <matthias.p@variscite.com>
 Installed-Size: 31
 Depends: gpiod (>= 2.0), iproute2, kmod, bluez, util-linux, var-gpio-utils, var-wireless-utils-wifi, var-wireless-utils-bt, firmware-nxp-wifi
 Filename: pool/trixie/i/iw612-utils_1.0+1a2a0154295e11c7b20628e7ae63c0377d659c30-r0_all.deb
-Size: 4056
-MD5sum: 42a43123673bdd2a585b0f9b6d73859a
-SHA1: 45b11d2d986ffae77f29a85b1620daa9e1c351c6
-SHA256: 426b2e2491abc93aca0b930a42499bdf9dfd82b2d120fde4d36b4b59394510a4
+Size: 4140
+MD5sum: 2f71eaaa4086fc6f257070233e8f5458
+SHA1: cc69b0b811fa45b1051a3f46e61a152f0af4db37
+SHA256: f7e888d1c389d0bdd59bb7407cf61af35fdfa0a3c2818432d582a09df3cb6c1e
 Section: embedded
 Priority: optional
 Homepage: https://github.com/varigit/meta-variscite-bsp-ti

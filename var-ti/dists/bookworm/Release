@@ -1,24 +1,24 @@
 Architectures: arm64
 Codename: bookworm
 Components: main
-Date: Tue, 01 Dec 2026 20:06:02 +0000
+Date: Wed, 02 Dec 2026 15:55:49 +0000
 Description: Variscite var-ti packages for bookworm
 Label: Variscite
 Origin: Variscite
 Suite: bookworm
 MD5Sum:
- b2492298828289bcb2a79cd34aaadc05              198 Release
+ 3a1d32f224b4430da6857d48a7db4c77              198 Release
  805fda8e81631e3a16c87ddfd7c5674f            22750 main/binary-arm64/Packages
- 3f0662aaa2bfd460ddf03abf58c45bf8             4305 main/binary-arm64/Packages.gz
+ 9d09f3d9cf39669f5358daa4ab45a311             4305 main/binary-arm64/Packages.gz
 SHA1:
- 17f529d521eb4689018765340fc18ca6f2ae96bf              198 Release
+ 84a62355fbc155b5afceee6e1dd61a5e56df931e              198 Release
  6062842e072d58593afc1a465e61a12931b17571            22750 main/binary-arm64/Packages
- 6361d1a84ff9d3d270a5b6951a2e9117b672ac05             4305 main/binary-arm64/Packages.gz
+ e054396568cea43854a929501026b80f67fa1c02             4305 main/binary-arm64/Packages.gz
 SHA256:
- 00eecac96df35dc33d4b5e5d047ac0ea591cd1c45dd41fda3cb75a475f8c45b3              198 Release
+ 7486b964ac79e4d4616128919dc4afa3f387cc5a131a2bc66260187e418b6631              198 Release
  b0fab4319603137026d29fbd05ad40a3d640b1927acbf6249ae76c08e73d0259            22750 main/binary-arm64/Packages
- 514922dfa1f1b4b90e147e2474b823bb5976f535a3a64dde0d919d5330ca4fd2             4305 main/binary-arm64/Packages.gz
+ 4ccd549c5f162c1ea28f73b2861e704321f9fa5dfc3d7b3eece771e2efdd0408             4305 main/binary-arm64/Packages.gz
 SHA512:
- 7c71c295af2c80817dcb376972aee6c6392668a243526ccf263a8e3a0374052fc4ad4dc5bc149014d5de6127f01b1243a9ffc5ab52e432624cb02593b8afca5d              198 Release
+ 26b382894005791830d237a6a50796b3c9a48a8b43b57ff52ee7766be56380e066e158602eff950d74a6f8bcaa65d0152b9de69b43987f3d5c082ce07b8e1c31              198 Release
  a009721976d0b4c9d4d8d5751126371c8e99187c6c02c536011558ea39e616a12f98c4c0d6e2d316bf586555e9715987b19880499a580f7aecb4b44672573117            22750 main/binary-arm64/Packages
- 4a9c895dd930434dc2a5a5a5d37b3131694ccf7cdb8a051782e044ab173540b5e397bfa1153eb3fd98b582f62724853eabdfd75eedbf73ca949adf14e304dc07             4305 main/binary-arm64/Packages.gz
+ fd55b0a47e410ab955068ccf32e88c9f746299af20c4946956c95f20ff1c67073673fcb11271d5be3e9dd9e43bdc4fab16000ba20d85ce0e372f0445e1fdeac8             4305 main/binary-arm64/Packages.gz
