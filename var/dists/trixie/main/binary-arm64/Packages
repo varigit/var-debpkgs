@@ -613,6 +613,26 @@ Description: Variscite MII Tool
  Modules (SOMs).
 
 Package: var-suspend-utils
+Version: 1.0+c7d0a13b5ceb24a6e4f557e63680f5c5218dc539-r1
+Architecture: all
+Maintainer: Matthias Proske <matthias.p@variscite.com>
+Installed-Size: 26
+Depends: systemd, iproute2, network-manager, wpasupplicant, psmisc
+Filename: pool/trixie/v/var-suspend-utils_1.0+c7d0a13b5ceb24a6e4f557e63680f5c5218dc539-r1_all.deb
+Size: 3588
+MD5sum: 0840114c29189c90353259219fd0f99d
+SHA1: 8ee9344a31072eb1c711d61c00fc7271d31bd8ac
+SHA256: 5d62fac6acfd81f4ad03329877f70d18ed8e32e1ac96aa943e5f7c62dd71c063
+Section: embedded
+Priority: optional
+Homepage: https://github.com/varigit/meta-variscite-bsp-imx
+Description: Variscite suspend and resume utilities
+ Platform-specific power management hooks for Variscite modules.
+ Execute OpenThread, Ethernet, Bluetooth, Wi-Fi and USB hub hooks
+ sequentially before system suspend and in reverse order after resume.
+ Includes NetworkManager integration for Debian systems.
+
+Package: var-suspend-utils
 Version: 1.0-r0
 Architecture: arm64
 Maintainer: NXP <lauren.post@nxp.com>

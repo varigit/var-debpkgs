@@ -1,24 +1,24 @@
 Architectures: arm64
 Codename: trixie
 Components: main
-Date: Wed, 02 Dec 2026 15:55:49 +0000
+Date: Thu, 03 Dec 2026 22:53:53 +0000
 Description: Variscite am62px-var-som packages for trixie
 Label: Variscite
 Origin: Variscite
 Suite: trixie
 MD5Sum:
- 9a3786f5b4c5b00cebe72fed8f0bffa9              200 Release
+ 35894e8af01a21b5348495aa7daac51f              200 Release
  7568ee4f6f2d4d457892411868a392b1             1127 main/binary-arm64/Packages
- cf81958564d43296ab79a68144abc8d7              711 main/binary-arm64/Packages.gz
+ cc38d350c09417e9ce9a3da9abe3ba39              711 main/binary-arm64/Packages.gz
 SHA1:
- 6550166f7af6ddc95c855ddeba6d56600dae8e71              200 Release
+ 4b798f26c8278e1ea02ab8faf8fe399d2d9b23c8              200 Release
  38fe0a694a6437bc2193f91eff18a933dba7dab5             1127 main/binary-arm64/Packages
- 591fce1422239098c021962b2c95f3a0a6a98962              711 main/binary-arm64/Packages.gz
+ 486811ed6a517851b8fffe60e6e42091d62b52a1              711 main/binary-arm64/Packages.gz
 SHA256:
- 87a3440267a6a47d951c26331a57d19b093e2a1ebd8009b6ba5b99a578b3eb4a              200 Release
+ cba9d078f251262b81984c77bded3fc045c6d5c2f6dfa42b6c3603fb1c2520a7              200 Release
  0751a0cab29d60b3d2159f0c1e3f588ef98f174a88d2c1fd286fd1bb75acc235             1127 main/binary-arm64/Packages
- 46ba8cf76d54ce03e1c999b8af30e1ccf553fef43b59670a263d505eb7006563              711 main/binary-arm64/Packages.gz
+ 20d7315ee695b85936737deaa6e33feb22ab2bf7eda7c93ff0495fad3d31b1ae              711 main/binary-arm64/Packages.gz
 SHA512:
- 81a62f454b59e63fade32a5aef5d3880af9e08ad7eec1b2b869a2ffe508c0ad3559ccc5f7cbf697fff2aa0b6fd5ca6c3d345642e3fd8f08536f49d4931643a0f              200 Release
+ db675d28e1bdc1335d80a93c3311057d01f9c33fa8bcb5f9793f20333e2029e3764822f185f079ee7542579f35a7b65e3af1cdc2b1ffdc6382e07e13d89c0366              200 Release
  8441618ab0ad10931af43e3a096aef0e79846f2e9940baa1a186e582d53ed558467c70951401680ef5aa7af9985af89211b00a794c55dd89ac7cc44a34c8576f             1127 main/binary-arm64/Packages
- a6f9e19a3ec2b9a670b8d4353f3de0b4a489a4fced1cd6b207caf7ee5e47a1d2840f5928cbd778826776f95ad19eec594d058e1dff637619ce80ea6690894dcb              711 main/binary-arm64/Packages.gz
+ b48b824a98dbf3e714726363118fa86eac318801d222a49dd358148b7280b7f018901809a13b86a3fe2a03ab3e29871579a0d6e64c175f30cc49e05db16bf6f6              711 main/binary-arm64/Packages.gz

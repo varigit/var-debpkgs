@@ -19,3 +19,24 @@ Description: Broadcom Wi-Fi and Bluetooth setup scripts for VAR-SOM-AM62
  .
  This package is not intended for VAR-SOM-AM62P or NXP i.MX boards.
 
+Package: bcm43xx-utils
+Version: 1.0+e10eeef387ea66f38ca49ade02b9081ffe118c0e-r1
+Architecture: all
+Maintainer: Matthias Proske <matthias.p@variscite.com>
+Installed-Size: 25
+Depends: i2c-tools, gpiod, kmod, bluez, udev, var-gpio-utils, var-wireless-utils-wifi, var-wireless-utils-bt, brcm-patchram-plus
+Filename: pool/trixie/b/bcm43xx-utils_1.0+e10eeef387ea66f38ca49ade02b9081ffe118c0e-r1_all.deb
+Size: 4932
+MD5sum: 547fbfae8033319725e278869b443688
+SHA1: 6b834b10261c5f364d9aa36e5997e71a81d7c062
+SHA256: 4b85d30ec7e10979a034776695505a9a424ce343bb2db2d3f6671773da7da42d
+Section: embedded
+Priority: optional
+Homepage: https://github.com/varigit/meta-variscite-bsp-ti
+Description: Broadcom Wi-Fi and Bluetooth setup scripts for VAR-SOM-AM62
+ Hardware-specific startup hooks for the Variscite VAR-SOM-AM62 with
+ Broadcom/Cypress Wi-Fi and Bluetooth hardware. These hooks are executed
+ by the services provided by var-wireless-utils.
+ .
+ This package is not intended for VAR-SOM-AM62P or NXP i.MX boards.
+
